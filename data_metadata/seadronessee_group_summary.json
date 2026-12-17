@@ -1,0 +1,540 @@
+{
+  "dataset": "SeaDronesSee ODv2 (anonymized group-level counts only)",
+  "num_classes": 5,
+  "class_names": [
+    "swimmer",
+    "boat",
+    "jetski",
+    "life_saving_appliances",
+    "buoy"
+  ],
+  "total_images": 10477,
+  "ratio_nums": [
+    26,
+    7,
+    7
+  ],
+  "ratio_den": 40,
+  "tol_num": 3,
+  "tol_den": 100,
+  "ratios": [
+    0.65,
+    0.175,
+    0.175
+  ],
+  "tol": 0.03,
+  "min_groups": [
+    15,
+    6,
+    6
+  ],
+  "groups": [
+    {
+      "group_id": "S01",
+      "group_number": 1,
+      "n_images": 475,
+      "is_fixed_test": true,
+      "class_pos_images": [
+        220,
+        343,
+        66,
+        39,
+        87
+      ]
+    },
+    {
+      "group_id": "S02",
+      "group_number": 2,
+      "n_images": 1338,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        657,
+        1031,
+        159,
+        90,
+        269
+      ]
+    },
+    {
+      "group_id": "S03",
+      "group_number": 3,
+      "n_images": 15,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        2,
+        15,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group_id": "S04",
+      "group_number": 4,
+      "n_images": 94,
+      "is_fixed_test": true,
+      "class_pos_images": [
+        72,
+        94,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group_id": "S05",
+      "group_number": 5,
+      "n_images": 60,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        0,
+        60,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group_id": "S06",
+      "group_number": 6,
+      "n_images": 1,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group_id": "S07",
+      "group_number": 7,
+      "n_images": 94,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        94,
+        94,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group_id": "S08",
+      "group_number": 8,
+      "n_images": 113,
+      "is_fixed_test": true,
+      "class_pos_images": [
+        91,
+        113,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group_id": "S09",
+      "group_number": 9,
+      "n_images": 394,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        357,
+        273,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group_id": "S10",
+      "group_number": 10,
+      "n_images": 136,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        77,
+        131,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group_id": "S11",
+      "group_number": 11,
+      "n_images": 40,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        34,
+        40,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group_id": "S12",
+      "group_number": 12,
+      "n_images": 47,
+      "is_fixed_test": true,
+      "class_pos_images": [
+        47,
+        47,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group_id": "S13",
+      "group_number": 13,
+      "n_images": 47,
+      "is_fixed_test": true,
+      "class_pos_images": [
+        47,
+        47,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group_id": "S14",
+      "group_number": 14,
+      "n_images": 67,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        67,
+        67,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group_id": "S15",
+      "group_number": 15,
+      "n_images": 47,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        47,
+        47,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group_id": "S16",
+      "group_number": 16,
+      "n_images": 26,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        26,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group_id": "S17",
+      "group_number": 17,
+      "n_images": 47,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        47,
+        47,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group_id": "S18",
+      "group_number": 18,
+      "n_images": 67,
+      "is_fixed_test": true,
+      "class_pos_images": [
+        67,
+        67,
+        0,
+        64,
+        0
+      ]
+    },
+    {
+      "group_id": "S19",
+      "group_number": 19,
+      "n_images": 219,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        214,
+        218,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group_id": "S20",
+      "group_number": 20,
+      "n_images": 19,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        19,
+        19,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group_id": "S21",
+      "group_number": 21,
+      "n_images": 47,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        47,
+        47,
+        0,
+        4,
+        0
+      ]
+    },
+    {
+      "group_id": "S22",
+      "group_number": 22,
+      "n_images": 243,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        243,
+        221,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group_id": "S23",
+      "group_number": 23,
+      "n_images": 297,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        0,
+        297,
+        0,
+        0,
+        266
+      ]
+    },
+    {
+      "group_id": "S24",
+      "group_number": 24,
+      "n_images": 413,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        267,
+        215,
+        56,
+        4,
+        255
+      ]
+    },
+    {
+      "group_id": "S25",
+      "group_number": 25,
+      "n_images": 417,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        417,
+        338,
+        255,
+        0,
+        413
+      ]
+    },
+    {
+      "group_id": "S26",
+      "group_number": 26,
+      "n_images": 421,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        419,
+        421,
+        61,
+        0,
+        391
+      ]
+    },
+    {
+      "group_id": "S27",
+      "group_number": 27,
+      "n_images": 339,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        233,
+        338,
+        246,
+        0,
+        339
+      ]
+    },
+    {
+      "group_id": "S28",
+      "group_number": 28,
+      "n_images": 421,
+      "is_fixed_test": true,
+      "class_pos_images": [
+        398,
+        232,
+        357,
+        0,
+        308
+      ]
+    },
+    {
+      "group_id": "S29",
+      "group_number": 29,
+      "n_images": 138,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        125,
+        90,
+        94,
+        0,
+        127
+      ]
+    },
+    {
+      "group_id": "S30",
+      "group_number": 30,
+      "n_images": 336,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        303,
+        229,
+        66,
+        265,
+        209
+      ]
+    },
+    {
+      "group_id": "S31",
+      "group_number": 31,
+      "n_images": 347,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        313,
+        306,
+        232,
+        0,
+        48
+      ]
+    },
+    {
+      "group_id": "S32",
+      "group_number": 32,
+      "n_images": 421,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        278,
+        319,
+        98,
+        278,
+        301
+      ]
+    },
+    {
+      "group_id": "S33",
+      "group_number": 33,
+      "n_images": 416,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        416,
+        377,
+        382,
+        111,
+        124
+      ]
+    },
+    {
+      "group_id": "S34",
+      "group_number": 34,
+      "n_images": 1268,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        1226,
+        295,
+        151,
+        0,
+        649
+      ]
+    },
+    {
+      "group_id": "S35",
+      "group_number": 35,
+      "n_images": 566,
+      "is_fixed_test": true,
+      "class_pos_images": [
+        502,
+        210,
+        45,
+        0,
+        194
+      ]
+    },
+    {
+      "group_id": "S36",
+      "group_number": 36,
+      "n_images": 79,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        0,
+        79,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group_id": "S37",
+      "group_number": 37,
+      "n_images": 363,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        300,
+        3,
+        59,
+        0,
+        42
+      ]
+    },
+    {
+      "group_id": "S38",
+      "group_number": 38,
+      "n_images": 292,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        244,
+        14,
+        142,
+        0,
+        29
+      ]
+    },
+    {
+      "group_id": "S39",
+      "group_number": 39,
+      "n_images": 307,
+      "is_fixed_test": false,
+      "class_pos_images": [
+        268,
+        0,
+        179,
+        1,
+        23
+      ]
+    }
+  ]
+}
