@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+title: "cageo-uav-group-split: Spatial Separation and Rare-Class Coverage in Grouped Validation of Aerial Flood Maps"
+message: "If you use this software or derived metadata in your research, please cite it using the metadata below."
+type: software
+version: "1.0.0"
+date-released: "2026-12-17"
+license: MIT
+authors:
+  - family-names: Wang
+    given-names: Tianyu
+    email: wangtianyu@sia.cn
+    affiliation: "State Key Laboratory of Robotics and Intelligent Systems, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China"
+  - family-names: Li
+    given-names: Dong
+    email: lidong@sia.cn
+    affiliation: "State Key Laboratory of Robotics and Intelligent Systems, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China"
+  - family-names: Xia
+    given-names: Changqing
+    email: xiachangqing@sia.cn
+    affiliation: "State Key Laboratory of Robotics and Intelligent Systems, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China"
+keywords:
+  - "Unmanned aerial vehicle imagery"
+  - "Flood mapping"
+  - "Spatial cross-validation"
+  - "Mixed-integer linear programming"
+  - "Rare-class coverage"
+  - "Cluster bootstrap"
+preferred-citation:
+  type: article
+  title: "Spatial Separation and Rare-Class Coverage in Grouped Validation of Aerial Flood Maps"
+  year: 2026
+  authors:
+    - family-names: Wang
+      given-names: Tianyu
+      affiliation: "State Key Laboratory of Robotics and Intelligent Systems, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China"
+    - family-names: Li
+      given-names: Dong
+      affiliation: "State Key Laboratory of Robotics and Intelligent Systems, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China"
+    - family-names: Xia
+      given-names: Changqing
+      affiliation: "State Key Laboratory of Robotics and Intelligent Systems, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China"
